@@ -1,0 +1,13 @@
+{
+  "name": "raft-lab-minimal",
+  "version": "1.0.0",
+  "description": "Minimal Raft leader election demo with Node.js and Express",
+  "main": "raft-node.js",
+  "type": "module",
+  "scripts": {
+    "start": "node cluster-starter.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
