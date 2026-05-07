@@ -13,7 +13,7 @@
 ноды слушают на своем порту (от 3001 до 3003)
 
 ```bash
-http://localhost:300<n>/
+http://localhost:300[n]/
 ```
 
 **GET**
@@ -52,9 +52,8 @@ npm run start
 ```bash
 http://localhost:3003/crash
 ```
-
-при желании можно запустить узлы вручную в трёх терминалах:
-
+чтобы понять, кто лидер, можно отправить любой ноде `/status` и найти в ответе строчку `"leaderId": "[leader_id]"` или посмотреть в логах сообщение вида 
 ```bash
-NODE_ID= PORT=3001 PEERS=http://127.0.0.1:3002,http://127.0.0.1:3003 node raft-node.js
+Node node3 (leader, term=2) becomes LEADER for term 2`
 ```
+в скрипте запуска `cluster-starter.js` номер ноды в id захардкожен равным последней цифре порта
